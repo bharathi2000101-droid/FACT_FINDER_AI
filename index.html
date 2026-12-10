@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI FactFinder</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🤖 AI FactFinder</h1>
+            <p>Your Intelligent Knowledge Assistant</p>
+        </header>
+
+        <main>
+
+            <h2>Ask Your Question</h2>
+
+            <p class="description">
+                Ask anything from the available knowledge base.
+            </p>
+
+            <textarea
+                id="question"
+                placeholder="Enter your question here..."
+                rows="4"></textarea>
+
+            <button id="askButton" onclick="askQuestion()">
+                Ask AI
+            </button>
+
+            <div id="loading" class="hidden">
+                Generating answer... Please wait.
+            </div>
+
+            <section id="answerSection" class="hidden">
+
+                <h2>AI Answer</h2>
+
+                <div id="answer"></div>
+
+                <h3>Retrieved Sources</h3>
+
+                <div id="sources"></div>
+
+            </section>
+
+            <div id="error" class="error"></div>
+
+        </main>
+
+        <footer>
+            <p>AI FactFinder | Powered by RAG and Ollama</p>
+        </footer>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

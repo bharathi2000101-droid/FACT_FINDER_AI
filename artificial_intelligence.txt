@@ -1,0 +1,17 @@
+ARTIFICIAL INTELLIGENCE
+
+Artificial Intelligence is a branch of computer science that enables machines to perform tasks that normally require human intelligence.
+
+AI is used in healthcare, education, banking, agriculture and transportation.
+
+Natural Language Processing enables computers to understand and process human language.
+
+Computer Vision enables computers to analyze images and videos.
+
+Generative AI creates new content such as text, images, audio and code.
+
+A Large Language Model is an AI model trained to understand and generate human language.
+
+Advantages of AI include automation, faster data processing, pattern recognition and improved productivity.
+
+Limitations include incorrect information, data bias and computing requirements.

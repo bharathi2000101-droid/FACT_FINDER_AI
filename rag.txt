@@ -1,0 +1,19 @@
+RETRIEVAL AUGMENTED GENERATION
+
+RAG stands for Retrieval-Augmented Generation.
+
+RAG retrieves relevant information from external knowledge sources and uses it to generate context-aware answers.
+
+The main components of RAG are document loading, text chunking, embedding generation, retrieval, context augmentation and LLM generation.
+
+An embedding is a numerical vector representation of text.
+
+Cosine similarity measures the similarity between two vectors.
+
+Retrieval identifies relevant information based on a user question.
+
+Augmentation adds retrieved information to the language model prompt.
+
+Generation creates the final answer using the retrieved context.
+
+Advantages of RAG include domain-specific answers, external knowledge access and reduced hallucinations.
